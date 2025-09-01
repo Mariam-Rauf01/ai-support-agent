@@ -1,0 +1,9 @@
+[project]
+name = "support-agent"
+version = "0.1.0"
+description = "This project is an AI-Powered Support Agent that uses Python and an agentic framework to handle customer queries automatically. It includes tools for issue triaging, response generation, and resolution suggestions. The system leverages async I/O for efficiency, modular design for scalability, and can be integrated into real-world support platforms."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai-agents>=0.2.4",
+]
